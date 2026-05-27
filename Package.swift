@@ -12,7 +12,7 @@ let package = Package(
     ],
     dependencies: [
         .package(
-            url: "https://github.com/unigeniee/swift-package-manager-geniee-ios-sdk.git",
+            url: "https://github.com/geniee-ssp/swift-package-manager-geniee-ios-sdk.git",
             from: "8.4.3"
         ),
         .package(
@@ -32,7 +32,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "GenieeIronSourceAdapter",
-            url: "https://github.com/unigeniee/geniee-ios-ironsource-adapter/releases/download/9.4.100/GenieeIronSourceAdapter.9.4.1.0.zip",
+            url: "https://github.com/geniee-ssp/geniee-ios-ironsource-adapter/releases/download/9.4.100/GenieeIronSourceAdapter.9.4.1.0.zip",
             checksum: "069a97d4ed2c20b218acd313a51a26327479449727cd357834a7dc1f788351f1"
         )
     ]
